@@ -23,6 +23,7 @@ const songs = ['Live and Let Live - Souls Of Mischief.flac',
     cover:'',
     file:`./final/songs/${file}`
 }));
+songs[songs.length - 1].cover = './assets/albumart.png';
 
 let current = 0;
 let art = null;
