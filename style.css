@@ -98,7 +98,7 @@ input[type="range"] {
     height: 6px;
     border-radius: 99px;
     cursor: pointer;
-    background: linear-gradient(to right, var(--text) var(-fill, 0%), rgba(255, 255, 255, 0.16) var(--fill, 0%));
+    background: linear-gradient(to right, var(--text) var(--fill, 0%), rgba(255, 255, 255, 0.16) var(--fill, 0%));
 }
 
 input[type="range"]:hover { height: 10px; }
@@ -175,4 +175,4 @@ button:focus-visible, input:focus-visible {
     cursor: pointer;
 }
 
-#songs button:hover, #songs button[aria-current="true"] { color: var(--text); }
+#songs button:hover, #songs li.active button { color: var(--text); }
