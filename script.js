@@ -15,7 +15,9 @@ const songs = ['Live and Let Live - Souls Of Mischief.flac',
   'No Scrubs - Radio Version - TLC.flac',
   'Coffin Nails - MF DOOM.flac',
   'Y.M.C.A. - The Minions.flac',
-  'Eclipse - Nujabes, Substantial.m4a'].map(file => ({
+  'Eclipse - Nujabes, Substantial.m4a',
+  'sum type beat - Akshat.wav'
+    ].map(file => ({
     title: file.replace(/\.[^.]+$/, ''),
     artist:'',
     cover:'',
