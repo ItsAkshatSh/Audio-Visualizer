@@ -1,9 +1,6 @@
 <h1 align="center">
   <br>
-  <img src="https://github.com/ItsAkshatSh/Glyph/blob/main/assets/Glyph.gif?raw=true" width=90%>
-  <br>
-  <br>
-  Glyph
+  Audio Visualizer
   <br>
 </h1>
 <div align="center">
@@ -25,7 +22,8 @@ To make the ASCII art, it splits the circle into a grid and draws a text charact
 
   <img width=80% height=60% src="https://github.com/ItsAkshatSh/Audio-Visualizer/blob/main/assets/Website-preview.png?raw=true">
   
+
+
+
+<h6>Thank you HackClub!</h6>
 </div>
-
-
-### Thank you HackClub!
